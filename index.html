@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My To-Do List</title>
+    <!-- Link to the single CSS file -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <h1>My To-Do List</h1>
+
+      <!-- To-Do Form -->
+      <form id="todo-form" class="todo-form">
+        <div class="input-group">
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="What needs to be done?"
+            required
+            aria-label="To-Do description"
+          />
+          <input type="date" id="date-input" required aria-label="Due date" />
+        </div>
+        <button type="submit" id="add-todo-btn">Add To-Do</button>
+        <div id="form-error" class="error-message" aria-live="polite"></div>
+      </form>
+
+      <!-- Filter and Search Section -->
+      <div class="controls">
+        <select id="filter-select" aria-label="Filter To-Dos by status">
+          <option value="all">All</option>
+          <option value="pending">Pending</option>
+          <option value="completed">Completed</option>
+        </select>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search To-Dos..."
+          aria-label="Search To-Dos"
+        />
+      </div>
+
+      <!-- To-Do List Display -->
+      <ul id="todo-list" class="todo-list" aria-live="polite">
+        <!-- To-Do items will be dynamically inserted here by JavaScript -->
+      </ul>
+    </div>
+
+    <!-- Link to the single JavaScript file -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
